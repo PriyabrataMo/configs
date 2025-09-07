@@ -1,0 +1,11 @@
+
+# >>> conda initialize >>>
+# !! Contents within this block are managed by 'conda init' !!
+if ( -f "/Users/priyabrata/miniconda3/etc/profile.d/conda.csh" ) then
+    source "/Users/priyabrata/miniconda3/etc/profile.d/conda.csh"
+else
+    setenv PATH "/Users/priyabrata/miniconda3/bin:$PATH"
+endif
+# <<< conda initialize <<<
+
+source "/Users/priyabrata/.acme.sh/acme.sh.csh"
